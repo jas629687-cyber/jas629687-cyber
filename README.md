@@ -13,7 +13,7 @@ My current focus is Python, AI application development, Machine Learning, and Fu
 ## 🧭 Explore My Profile
 
 \<details open>
-\<summary>🌟 About Me\</summary>
+🌟 About Me
 
 - 🎓 B.E. CSE (AI & ML)
 - 🤖 Aspiring AI Engineer
