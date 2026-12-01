@@ -1,86 +1,173 @@
-# 👋 Hi there, I'm Jasmine!
+# 👋 Hey there! I'm Jasmine
 
-### 🎓 B.E. CSE (AI & ML) Student | Aspiring AI Engineer
+### 🎓 AI & ML Engineering Student | Aspiring AI Engineer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=AI+%26+ML+Engineering+Student;Python+Developer;Building+AI+Applications;Learning+and+Building+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=AI+%26+ML+Engineering+Student;Python+Developer;Building+AI+Applications;Learning+and+Building+Every+Day)" alt="Typing SVG" /> \</p>
+> *Turning curiosity into code, and code into intelligent applications.*
 
----
+I'm a third-year B.E. CSE (AI & ML) student who loves exploring technology, building applications, and learning how software works behind the scenes.
 
-## 🌟 About Me
-
-I'm an AI & ML engineering student passionate about technology, problem-solving, and building useful applications.
-
-- 🎓 Currently pursuing B.E. CSE (AI & ML)
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Learning Python, JavaScript, and Full Stack Development
-- 🚀 Building projects using React.js and Node.js
-- 🌱 Currently exploring AI application development
-- 🎯 My goal is to become an AI Engineer
+My current focus is Python, AI application development, Machine Learning, and Full Stack Development.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧭 Explore My Profile
 
-### Programming Languages
+\<details open>
+\<summary>🌟 About Me\</summary>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" /> \</p>
+- 🎓 B.E. CSE (AI & ML)
+- 🤖 Aspiring AI Engineer
+- 💻 Python and JavaScript developer
+- 🌱 Currently learning AI application development
+- 🚀 Building practical projects and improving my coding skills
+- 🎯 Dream: Build useful AI-powered applications
 
-### Frameworks & Tools
+\</details>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,vite,git,github,vscode](https://skillicons.dev/icons?i=react,nodejs,express,vite,git,github,vscode)" /> \</p>
+\<details>
+\<summary>🛠️ My Technical Skills\</summary>
+
+### Programming
+
+`Python` · `JavaScript` · `HTML` · `CSS`
+
+### Web Development
+
+`React.js` · `Node.js` · `Express.js` · `Vite`
 
 ### AI & Data
 
-\<p>   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-Learning-blue?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-Learning-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-Learning-purple?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Learning-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Generative%20AI-Exploring-green?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-Exploring-green?style=for-the-badge)" /> \</p>
+`Artificial Intelligence` · `Machine Learning` · `Generative AI` · `Data Analysis`
+
+### Developer Tools
+
+`Git` · `GitHub` · `VS Code`
+
+\</details>
 
 ---
 
-## 🚀 My Projects
+## 🚀 Featured Projects
 
-| Project                      | Description                                | Technologies      |
-| ---------------------------- | ------------------------------------------ | ----------------- |
-| Student Management System    | Student dashboard and management interface | React, JavaScript |
-| Student Registration Form    | Interactive student registration interface | React, CSS        |
-| Student ID Card System       | Student ID card creation and management    | React, JavaScript |
-| Student Record Management    | File-based student record application      | Node.js           |
-| My First Node.js Application | Express server with multiple API endpoints | Node.js, Express  |
+\<details open>
+\<summary>🎓 Student Management System\</summary>
+
+A React-based student management interface with dashboard navigation and multiple pages.
+
+**Technologies:** React.js · JavaScript · CSS
+
+**Key features:**
+
+- Dashboard layout
+- Student listing and details
+- Sidebar and navbar
+- Page navigation
+- Custom 404 page
+
+\</details>
+
+\<details>
+\<summary>📝 Student Registration Form\</summary>
+
+A user-friendly registration interface designed to collect student information.
+
+**Technologies:** React.js · JavaScript · CSS
+
+**Key features:**
+
+- Student information form
+- Form input handling
+- Mobile number validation
+- Responsive interface
+
+\</details>
+
+\<details> \<summary>🪪 Student ID Card System\</summary>
+
+A student card application for displaying student details in a structured ID card format.
+
+**Technologies:** React.js · JavaScript · CSS
+
+\</details>
+
+\<details> \<summary>📂 Student Record Management System\</summary>
+
+A file-based application built with Node.js to manage student records.
+
+**Technologies:** Node.js · JavaScript · File System
+
+**Key features:**
+
+- Add student records
+- View student information
+- Search records
+- File-based data storage
+
+\</details>
+
+\<details> \<summary>🌐 My First Node.js Application\</summary>
+
+An Express.js application demonstrating HTTP routes and basic API development.
+
+**Technologies:** Node.js · Express.js · REST API
+
+**API concepts:**
+
+- GET routes
+- Query parameters
+- Route parameters
+- JSON responses
+
+\</details>
 
 ---
 
-## 📊 GitHub Statistics
+## 🧠 Currently Learning
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 🔥 Contribution Streak
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 📈 Contribution Graph
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&theme=tokyo-night\&hide_border=true)" /> \</p>
+| Area            | Focus                     |
+| --------------- | ------------------------- |
+| Python          | Programming fundamentals  |
+| AI & ML         | Machine Learning concepts |
+| Generative AI   | Building AI applications  |
+| Web Development | React and Node.js         |
+| Problem Solving | Coding practice and logic |
 
 ---
 
-## 🌱 Currently Learning
+## 📈 My Developer Journey
 
-- Python for AI and Machine Learning
-- Data Structures and Algorithms
-- Machine Learning fundamentals
-- Generative AI and AI applications
-- Full Stack Web Development
+```text
+Python Fundamentals
+        ↓
+Data Structures & Algorithms
+        ↓
+Machine Learning
+        ↓
+AI Application Development
+        ↓
+Building Real-World AI Projects
+```
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 My Goals
 
-\<p>   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+- Build practical AI applications
+- Improve Python and problem-solving skills
+- Develop full-stack projects
+- Learn Machine Learning deeply
+- Create a strong technical portfolio
 
 ---
 
-\<p align="center">   \<b>✨ Learning. Building. Improving. One project at a time.\</b> \</p>
+## 🤝 Let's Build Something
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&style=flat-square\&color=blue)" alt="Profile views" /> \</p>
+I'm always excited to learn new technologies, collaborate on projects, and explore creative ideas.
+
+### 💫 A little reminder
+
+> Great developers are not born — they learn, build, break things, fix them, and grow.
+
+\<p align="center">
+&#x20; \<b>✨ Learning every day. Building with purpose. Growing through code. ✨\</b>
+\</p>
